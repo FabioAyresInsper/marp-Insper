@@ -37,7 +37,7 @@ def process_lectures(
                     '--pdf',
                     '--allow-local-files',
                     '--theme',
-                    'insper-theme.css',
+                    '../src/insper-theme.css',
                     str(markdown_file_path),
                 ],
                 check=True,
