@@ -1,26 +1,27 @@
---- 
+---
 marp: true
 size: 16:9
 theme: insper
 math: mathjax
 ---
 
-![bg](../example/first.png)
-
 <!-- _class: first -->
 
 # Disciplina da Disciplina
+
 ## Aula &aula
+
 ### Professor
+
 #### 2022-2
 
 ---
 
 # Esta Aula
 
-* Exemplo de uso do Marp com layout Insper
-* Para criar novos stilos ou mudar posições, basta modificar o style acima
-* Veja a documentação do Marp para mais detalhes
+-   Exemplo de uso do Marp com layout Insper
+-   Para criar novos stilos ou mudar posições, basta modificar o style acima
+-   Veja a documentação do Marp para mais detalhes
 
 ---
 
@@ -44,14 +45,14 @@ Pergunta de impacto?
 
 # Como fazer duas colunas?
 
-$$ n_1 + n_2 * n_3 $$
+$$ n_1 + n_2 \* n_3 $$
 ![center](../example/astexemp3.jpeg)
 
 Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
 
 Exemplo ao lado:
 
-#1: Bla Bla Bla 
+#1: Bla Bla Bla
 #2: Bla Bla Bla
 #1: Bla Bla Bla
 #3: Bla Bla Bla
@@ -67,14 +68,14 @@ Exemplo ao lado:
 
 # Comprime o espaçamento
 
-* Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
-* Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
-* Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
-* Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
-* Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
-* Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
-* Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
-* Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
+-   Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
+-   Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
+-   Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
+-   Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
+-   Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
+-   Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
+-   Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
+-   Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla Bla
 
 ---
 
