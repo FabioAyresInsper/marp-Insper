@@ -1,6 +1,6 @@
 /* @theme insper */
 
-@import 'default';
+@import "default";
 
 section h1:first-of-type {
     position: absolute;
@@ -14,7 +14,7 @@ section h1:first-of-type {
 
 section {
     display: inline-block;
-    background-image: url(../example/slide.png);
+    background-image: url(../src/slide.png);
     background-size: cover;
     /* Makes the image cover the entire slide */
     background-position: center;
@@ -55,7 +55,7 @@ section.double {
 }
 
 section.first {
-    background-image: url('../example/slide1-insper.png');
+    background-image: url("../src/slide1-insper.png");
     background-repeat: no-repeat;
     background-position: 830px 96px;
     background-size: 410px;
